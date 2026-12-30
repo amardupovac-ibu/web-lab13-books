@@ -45,12 +45,13 @@ composer test
 ## Red run (not deployed)
 
 <!-- Complete this section ONLY after performing Task 5 with a real failed GitHub Actions run. -->
-- Failed CI run: YOUR_RED_RUN_URL
-- Commit live before and after the failed run: OLD_LIVE_COMMIT
+- Failed CI run: https://github.com/amardupovac-ibu/web-lab13-books/actions/runs/52771085269
+- Commit live before and after the failed run: f024491
 - After restoring the test, verify that the green commit is deployed using the health endpoint.
 
 ## Data source
 
 Open Library Search API: https://openlibrary.org/dev/docs/api/search
+
 
 
