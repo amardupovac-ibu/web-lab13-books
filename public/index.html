@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="./">Book<span>Finder</span></a>
+            <span class="header-label">Open Library search</span>
+        </div>
+    </header>
+    <main class="container">
+        <section class="search-panel">
+            <h1>Find your next book.</h1>
+            <p>Search by title or author and explore books from Open Library's catalog.</p>
+            <form id="searchForm" class="search-form" role="search">
+                <label for="query">Title or author</label>
+                <div class="search-row">
+                    <input id="query" name="q" type="search" value="Dune" placeholder="e.g. Jane Austen" minlength="2" maxlength="100" required>
+                    <button id="searchButton" type="submit">Search</button>
+                </div>
+            </form>
+        </section>
+        <section class="results-section" aria-labelledby="resultsHeading">
+            <div class="section-heading">
+                <h2 id="resultsHeading">Search results</h2>
+                <span id="count" class="result-count" hidden></span>
+            </div>
+            <p id="status" class="status" role="status" aria-live="polite">Loading books…</p>
+            <div class="book-grid" id="results" aria-busy="true"></div>
+        </section>
+    </main>
+    <footer class="container footer">
+        <span>Data: <a href="https://openlibrary.org/" target="_blank" rel="noopener noreferrer">Open Library</a></span>
+        <span>Version <code id="version">…</code></span>
+    </footer>
+</body>
+</html>
