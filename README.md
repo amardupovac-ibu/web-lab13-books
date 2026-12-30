@@ -3,7 +3,7 @@
 <!-- Replace amardupovac-ibu in BOTH parts of the badge with your real GitHub username. -->
 [![CI](https://github.com/amardupovac-ibu/web-lab13-books/actions/workflows/ci.yml/badge.svg)](https://github.com/amardupovac-ibu/web-lab13-books/actions/workflows/ci.yml)
 
-**Live:** YOUR_RENDER_LIVE_URL
+**Live:** https://web-lab13-books.onrender.com
 
 Book Finder searches the Open Library catalog by title or author and shows a book's title, author, publication year and edition count. The page calls our PHP endpoint, which requests the public API and returns a smaller JSON response. No API key is required.
 
@@ -52,4 +52,5 @@ composer test
 ## Data source
 
 Open Library Search API: https://openlibrary.org/dev/docs/api/search
+
 

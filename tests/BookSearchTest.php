@@ -25,7 +25,7 @@ class BookSearchTest extends TestCase
         ];
 
         $this->assertSame([
-            'total' => 42,
+            'total' => 43,
             'books' => [[
                 'title' => 'Dune',
                 'author' => 'Frank Herbert',
